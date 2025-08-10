@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelWithSheikh | Explore the World, Your Way</title>
+    <meta name="description" content="Premium travel agency offering bespoke travel experiences worldwide. Book your dream vacation today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/images/icons/compass.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-inner">
+            <div class="compass-spinner"></div>
+            <p>Loading your adventure...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                <span>TravelWith<span>Sheikh</span></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="destinations.html">Destinations <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="destinations.html#europe">Europe</a></li>
+                        <li><a href="destinations.html#asia">Asia</a></li>
+                        <li><a href="destinations.html#americas">Americas</a></li>
+                        <li><a href="destinations.html#africa">Africa</a></li>
+                        <li><a href="destinations.html#middle-east">Middle East</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="video-background">
+            <video autoplay muted loop id="heroVideo">
+                <source src="assets/videos/hero-background.mp4" type="video/mp4">
+                
+            </video>
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Explore the World, <span>Your Way</span></h1>
+            <p class="hero-subtitle">Discover unforgettable experiences with our expert travel planners</p>
+            
+            <div class="search-box">
+                <form>
+                    <div class="form-group">
+                        <label for="destination"><i class="fas fa-map-marker-alt"></i> Destination</label>
+                        <input type="text" id="destination" placeholder="Where to?">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-in"><i class="fas fa-calendar-alt"></i> Check In</label>
+                        <input type="date" id="check-in">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-out"><i class="fas fa-calendar-alt"></i> Check Out</label>
+                        <input type="date" id="check-out">
+                    </div>
+                    <div class="form-group">
+                        <label for="travelers"><i class="fas fa-user-friends"></i> Travelers</label>
+                        <select id="travelers">
+                            <option value="1">1 Traveler</option>
+                            <option value="2">2 Travelers</option>
+                            <option value="3">3 Travelers</option>
+                            <option value="4">4 Travelers</option>
+                            <option value="5+">5+ Travelers</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow">Search</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="floating-elements">
+            <div class="floating-icon" style="left: 10%; top: 20%; animation-delay: 0s;">
+                <i class="fas fa-umbrella-beach"></i>
+            </div>
+            <div class="floating-icon" style="left: 85%; top: 30%; animation-delay: 1s;">
+                <i class="fas fa-mountain"></i>
+            </div>
+            <div class="floating-icon" style="left: 25%; top: 70%; animation-delay: 2s;">
+                <i class="fas fa-plane"></i>
+            </div>
+            <div class="floating-icon" style="left: 70%; top: 80%; animation-delay: 3s;">
+                <i class="fas fa-hotel"></i>
+            </div>
+        </div>
+        
+        <a href="#popular-destinations" class="scroll-down">
+            <span></span>
+            <span></span>
+            <span></span>
+        </a>
+    </header>
+
+    <!-- Popular Destinations Section -->
+    <section id="popular-destinations" class="section destinations-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular <span>Destinations</span></h2>
+                <p class="section-subtitle">Explore our most sought-after travel experiences</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="assets/images/destinations/maldives.jpg" alt="Maldives" >
+                        <div class="card-badge">Bestseller</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Maldives</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.7 (128 reviews)</span>
+                        </div>
+                        <p>Crystal clear waters and overwater bungalows await in this tropical paradise.</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,299</span>
+                            <a href="destination-detail.html?destination=maldives" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="assets/images/destinations/paris.jpg" alt="Paris" >
+                        <div class="card-badge">Romantic</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Paris</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (245 reviews)</span>
+                        </div>
+                        <p>The city of love, art, and exquisite cuisine that captivates every visitor.</p>
+                        <div class="card-footer">
+                            <span class="price">From $899</span>
+                            <a href="destination-detail.html?destination=paris" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="assets/images/destinations/tokyo.jpg" alt="Tokyo" >
+                        <div class="card-badge">Trending</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tokyo</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.5 (187 reviews)</span>
+                        </div>
+                        <p>Where ancient tradition meets cutting-edge technology in perfect harmony.</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,199</span>
+                            <a href="destination-detail.html?destination=tokyo" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="destinations.html" class="btn btn-primary btn-large">View All Destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose <span>TravelWithSheikh</span></h2>
+                <p class="section-subtitle">We go above and beyond to make your journey unforgettable</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Expertise</h3>
+                    <p>Our team has personally visited every destination we offer, ensuring authentic recommendations.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Personalized Service</h3>
+                    <p>Tailored itineraries designed specifically for your preferences and travel style.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Travel Protection</h3>
+                    <p>Comprehensive coverage options to protect your investment and give you peace of mind.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>VIP Access</h3>
+                    <p>Exclusive perks and upgrades at top hotels and resorts through our partnerships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-title">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="120">0</div>
+                    <div class="stat-title">Destinations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="9500">0</div>
+                    <div class="stat-title">Happy Travelers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="24">0</div>
+                    <div class="stat-title">/7 Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our <span>Travelers Say</span></h2>
+                <p class="section-subtitle">Don't just take our word for it - hear from our satisfied clients</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"TravelWithSheikh planned our honeymoon to the Maldives, and it was absolutely perfect. Every detail was taken care of, from the airport transfers to the romantic sunset dinner. We couldn't have asked for a better experience!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah Johnson">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <p>Honeymoon in Maldives</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"As a solo female traveler, I was nervous about visiting Japan for the first time. TravelWithSheikh arranged everything perfectly - the guides were knowledgeable, the hotels were excellent, and I felt completely safe throughout my trip."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Emily Chen">
+                            <div>
+                                <h4>Emily Chen</h4>
+                                <p>Solo Trip to Japan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"Our family vacation to Italy was made stress-free thanks to TravelWithSheikh. They understood exactly what we needed - kid-friendly activities, centrally located hotels, and plenty of gelato stops! We'll definitely use them again."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Rodriguez">
+                            <div>
+                                <h4>Michael Rodriguez</h4>
+                                <p>Family Trip to Italy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots"></div>
+                <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready for Your Next Adventure?</h2>
+                <p>Let us craft the perfect getaway tailored just for you. Our travel experts are standing by to make your dream vacation a reality.</p>
+                <div class="cta-buttons">
+                    <a href="destinations.html" class="btn btn-primary btn-glow">Explore Destinations</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>Get Travel Inspiration</h3>
+                <p>Subscribe to our newsletter for exclusive deals, travel tips, and destination highlights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                        <span>TravelWith<span>Sheikh</span></span>
+                    </div>
+                    <p>Explore the World, Your Way. We specialize in creating unforgettable travel experiences tailored to your unique style and preferences.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Dubai, UAE</li>
+                        <li><i class="fas fa-phone-alt"></i> +971 4 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@travelwithsheikh.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 TravelWithSheikh. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/slider.js"></script>
+</body>
+</html>

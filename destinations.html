@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | TravelWithSheikh</title>
+    <meta name="description" content="Explore our curated collection of world-class destinations. Find your perfect getaway with TravelWithSheikh.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/images/icons/compass.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-inner">
+            <div class="compass-spinner"></div>
+            <p>Loading destinations...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                <span>TravelWith<span>Sheikh</span></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="destinations.html" class="active">Destinations <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="destinations.html#europe">Europe</a></li>
+                        <li><a href="destinations.html#asia">Asia</a></li>
+                        <li><a href="destinations.html#americas">Americas</a></li>
+                        <li><a href="destinations.html#africa">Africa</a></li>
+                        <li><a href="destinations.html#middle-east">Middle East</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Destinations Hero -->
+    <section class="page-hero destinations-hero">
+        <div class="hero-content">
+            <h1>Discover Your <span>Dream Destination</span></h1>
+            <p>From tropical beaches to bustling cities, find the perfect place for your next adventure</p>
+        </div>
+    </section>
+
+    <!-- Destinations Filter -->
+    <section class="section filter-section">
+        <div class="container">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label for="region-filter"><i class="fas fa-globe-americas"></i> Region</label>
+                    <select id="region-filter">
+                        <option value="all">All Regions</option>
+                        <option value="europe">Europe</option>
+                        <option value="asia">Asia</option>
+                        <option value="americas">Americas</option>
+                        <option value="africa">Africa</option>
+                        <option value="middle-east">Middle East</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="type-filter"><i class="fas fa-umbrella-beach"></i> Trip Type</label>
+                    <select id="type-filter">
+                        <option value="all">All Types</option>
+                        <option value="beach">Beach</option>
+                        <option value="city">City</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="cruise">Cruise</option>
+                        <option value="cultural">Cultural</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="price-filter"><i class="fas fa-wallet"></i> Price Range</label>
+                    <select id="price-filter">
+                        <option value="all">Any Price</option>
+                        <option value="budget">Budget ($500-$1000)</option>
+                        <option value="mid-range">Mid-Range ($1000-$2500)</option>
+                        <option value="luxury">Luxury ($2500+)</option>
+                    </select>
+                </div>
+                
+                <button id="reset-filters" class="btn btn-outline">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="section destinations-grid-section">
+        <div class="container">
+            <div id="europe" class="destination-category">
+                <h2 class="category-title">Europe</h2>
+                <div class="destinations-grid">
+                    <div class="destination-card" data-region="europe" data-type="city" data-price="mid-range">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/paris.jpg" alt="Paris" >
+                            <div class="card-badge">Romantic</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Paris, France</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (245 reviews)</span>
+                            </div>
+                            <p>The city of love, art, and exquisite cuisine that captivates every visitor.</p>
+                            <div class="card-footer">
+                                <span class="price">From $899</span>
+                                <a href="destination-detail.html?destination=paris" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card" data-region="europe" data-type="cultural" data-price="mid-range">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/rome.jpg" alt="Rome" >
+                            <div class="card-badge">Historical</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Rome, Italy</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.7 (198 reviews)</span>
+                            </div>
+                            <p>Walk through history in this eternal city of ancient ruins and Renaissance art.</p>
+                            <div class="card-footer">
+                                <span class="price">From $799</span>
+                                <a href="destination-detail.html?destination=rome" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card" data-region="europe" data-type="beach" data-price="luxury">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/santorini.jpg" alt="Santorini" >
+                            <div class="card-badge">Honeymoon</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Santorini, Greece</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (176 reviews)</span>
+                            </div>
+                            <p>Whitewashed buildings and stunning sunsets over the Aegean Sea.</p>
+                            <div class="card-footer">
+                                <span class="price">From $1,499</span>
+                                <a href="destination-detail.html?destination=santorini" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="asia" class="destination-category">
+                <h2 class="category-title">Asia</h2>
+                <div class="destinations-grid">
+                    <div class="destination-card" data-region="asia" data-type="city" data-price="mid-range">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/tokyo.jpg" alt="Tokyo" >
+                            <div class="card-badge">Trending</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Tokyo, Japan</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>4.5 (187 reviews)</span>
+                            </div>
+                            <p>Where ancient tradition meets cutting-edge technology in perfect harmony.</p>
+                            <div class="card-footer">
+                                <span class="price">From $1,199</span>
+                                <a href="destination-detail.html?destination=tokyo" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card" data-region="asia" data-type="beach" data-price="luxury">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/maldives.jpg" alt="Maldives" >
+                            <div class="card-badge">Bestseller</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Maldives</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.7 (128 reviews)</span>
+                            </div>
+                            <p>Crystal clear waters and overwater bungalows await in this tropical paradise.</p>
+                            <div class="card-footer">
+                                <span class="price">From $1,299</span>
+                                <a href="destination-detail.html?destination=maldives" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card" data-region="asia" data-type="cultural" data-price="budget">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/bali.jpg" alt="Bali">
+                            <div class="card-badge">Spiritual</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Bali, Indonesia</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.8 (203 reviews)</span>
+                            </div>
+                            <p>Island of gods with lush jungles, spiritual retreats, and stunning beaches.</p>
+                            <div class="card-footer">
+                                <span class="price">From $699</span>
+                                <a href="destination-detail.html?destination=bali" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="americas" class="destination-category">
+                <h2 class="category-title">Americas</h2>
+                <div class="destinations-grid">
+                    <div class="destination-card" data-region="americas" data-type="city" data-price="mid-range">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/new-york.jpg" alt="New York" >
+                            <div class="card-badge">Iconic</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>New York, USA</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>4.3 (156 reviews)</span>
+                            </div>
+                            <p>The city that never sleeps, full of iconic landmarks and endless energy.</p>
+                            <div class="card-footer">
+                                <span class="price">From $999</span>
+                                <a href="destination-detail.html?destination=new-york" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="middle-east" class="destination-category">
+                <h2 class="category-title">Middle East</h2>
+                <div class="destinations-grid">
+                    <div class="destination-card" data-region="middle-east" data-type="city" data-price="luxury">
+                        <div class="card-image">
+                            <img src="assets/images/destinations/dubai.jpg" alt="Dubai" >
+                            <div class="card-badge">Luxury</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Dubai, UAE</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.6 (167 reviews)</span>
+                            </div>
+                            <p>A futuristic city of skyscrapers, luxury shopping, and desert adventures.</p>
+                            <div class="card-footer">
+                                <span class="price">From $1,199</span>
+                                <a href="destination-detail.html?destination=dubai" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Can't Find What You're Looking For?</h2>
+                <p>Our travel experts can create a custom itinerary tailored to your exact preferences.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-glow">Contact Our Experts</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                        <span>TravelWith<span>Sheikh</span></span>
+                    </div>
+                    <p>Explore the World, Your Way. We specialize in creating unforgettable travel experiences tailored to your unique style and preferences.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Dubai, UAE</li>
+                        <li><i class="fas fa-phone-alt"></i> +971 4 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@travelwithsheikh.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 TravelWithSheikh. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/filters.js"></script>
+</body>
+</html>

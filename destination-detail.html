@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maldives | TravelWithSheikh</title>
+    <meta name="description" content="Experience the ultimate tropical paradise in the Maldives with TravelWithSheikh. Overwater bungalows, crystal clear waters, and unforgettable sunsets await.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/images/icons/compass.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-inner">
+            <div class="compass-spinner"></div>
+            <p>Loading your destination...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                <span>TravelWith<span>Sheikh</span></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="destinations.html">Destinations <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="destinations.html#europe">Europe</a></li>
+                        <li><a href="destinations.html#asia">Asia</a></li>
+                        <li><a href="destinations.html#americas">Americas</a></li>
+                        <li><a href="destinations.html#africa">Africa</a></li>
+                        <li><a href="destinations.html#middle-east">Middle East</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Destination Hero -->
+    <section class="destination-hero">
+        <div class="hero-image">
+            <img src="assets/images/destinations/maldives.jpg" alt="Maldives" loading="lazy">
+        </div>
+        <div class="hero-content">
+            <h1>Maldives</h1>
+            <div class="hero-meta">
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>4.7 (128 reviews)</span>
+                </div>
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i> Indian Ocean
+                </div>
+            </div>
+            <div class="price-tag">
+                <span class="from">From</span>
+                <span class="amount">$1,299</span>
+                <span class="per">per person</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Booking Bar (Mobile) -->
+    <div class="sticky-booking-bar">
+        <div class="price">
+            <span>From $1,299</span>
+            <small>per person</small>
+        </div>
+        <a href="#booking" class="btn btn-primary btn-glow">Book Now</a>
+    </div>
+
+    <!-- Destination Content -->
+    <section class="section destination-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Experience Paradise in the Maldives</h2>
+                    <p>Welcome to the Maldives, a tropical paradise of pristine white-sand beaches, crystal-clear turquoise waters, and luxurious overwater bungalows. This archipelago of 26 atolls in the Indian Ocean is the perfect destination for honeymooners, couples, and anyone seeking ultimate relaxation in a breathtaking setting.</p>
+                    
+                    <div class="highlight-box">
+                        <h3>Why You'll Love It</h3>
+                        <div class="highlight-grid">
+                            <div class="highlight-item">
+                                <i class="fas fa-umbrella-beach"></i>
+                                <span>World's Best Beaches</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-water"></i>
+                                <span>Vibrant Marine Life</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-sun"></i>
+                                <span>Year-Round Sunshine</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-heart"></i>
+                                <span>Romantic Getaway</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3>Itinerary Highlights</h3>
+                    <div class="itinerary">
+                        <div class="itinerary-day">
+                            <div class="day-number">Day 1</div>
+                            <div class="day-content">
+                                <h4>Arrival in Malé - Transfer to Your Resort</h4>
+                                <p>Upon arrival at Velana International Airport, you'll be greeted by our representative and transferred to your luxury resort via speedboat or seaplane (depending on location). Settle into your overwater villa and enjoy your first sunset in paradise.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="itinerary-day">
+                            <div class="day-number">Day 2</div>
+                            <div class="day-content">
+                                <h4>Island Exploration & Snorkeling</h4>
+                                <p>After breakfast, join a guided snorkeling tour to explore the vibrant coral reefs teeming with tropical fish, sea turtles, and maybe even a friendly reef shark. In the afternoon, enjoy a private beach picnic on a secluded sandbank.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="itinerary-day">
+                            <div class="day-number">Day 3</div>
+                            <div class="day-content">
+                                <h4>Sunset Cruise & Spa Treatment</h4>
+                                <p>Spend the morning at leisure relaxing in your villa or by the infinity pool. In the evening, embark on a romantic sunset dolphin cruise followed by a couples' spa treatment at the resort's overwater spa.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="itinerary-day">
+                            <div class="day-number">Day 4-6</div>
+                            <div class="day-content">
+                                <h4>At Your Leisure</h4>
+                                <p>Enjoy these days to relax and explore at your own pace. Optional activities include scuba diving, fishing excursions, local island visits, or simply soaking up the sun on your villa's private deck.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="itinerary-day">
+                            <div class="day-number">Day 7</div>
+                            <div class="day-content">
+                                <h4>Departure</h4>
+                                <p>After a final breakfast with ocean views, transfer back to the airport for your flight home, taking with you unforgettable memories of your Maldivian paradise.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3>What's Included</h3>
+                    <div class="included">
+                        <div class="included-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>7 nights in luxury overwater villa</span>
+                        </div>
+                        <div class="included-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Daily breakfast & dinner</span>
+                        </div>
+                        <div class="included-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Return airport transfers</span>
+                        </div>
+                        <div class="included-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Guided snorkeling tour</span>
+                        </div>
+                        <div class="included-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sunset dolphin cruise</span>
+                        </div>
+                        <div class="included-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Couples' spa treatment</span>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <h3>Location</h3>
+                        <div id="destination-map"></div>
+                    </div>
+                    
+                    <div class="reviews-section">
+                        <h3>Traveler Reviews</h3>
+                        <div class="reviews-grid">
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Miller">
+                                    <div>
+                                        <h4>Sarah Miller</h4>
+                                        <div class="rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p>"Our honeymoon in the Maldives was absolutely magical thanks to TravelWithSheikh. Every detail was perfect - from the stunning villa to the incredible snorkeling trip. The staff at the resort treated us like royalty. Worth every penny!"</p>
+                                <div class="review-date">March 2023</div>
+                            </div>
+                            
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="James Wilson">
+                                    <div>
+                                        <h4>James Wilson</h4>
+                                        <div class="rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p>"The Maldives exceeded all expectations. The water is even more beautiful in person. TravelWithSheikh helped us choose the perfect resort for our anniversary trip. The sunset cruise was a highlight - we saw dozens of dolphins!"</p>
+                                <div class="review-date">January 2023</div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline">See All Reviews (128)</button>
+                    </div>
+                </div>
+                
+                <div class="sidebar">
+                    <div id="booking" class="booking-widget">
+                        <h3>Book This Trip</h3>
+                        <form class="booking-form">
+                            <div class="form-group">
+                                <label for="check-in">Check In</label>
+                                <input type="date" id="check-in" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="check-out">Check Out</label>
+                                <input type="date" id="check-out" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Guests</label>
+                                <select id="guests" required>
+                                    <option value="1">1 Adult</option>
+                                    <option value="2" selected>2 Adults</option>
+                                    <option value="3">3 Adults</option>
+                                    <option value="4">4 Adults</option>
+                                    <option value="family">Family (2 Adults + 2 Children)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="room-type">Villa Type</label>
+                                <select id="room-type" required>
+                                    <option value="sunset">Sunset Overwater Villa ($1,299)</option>
+                                    <option value="lagoon">Lagoon Villa with Pool ($1,499)</option>
+                                    <option value="beach">Beachfront Pool Villa ($1,199)</option>
+                                    <option value="ocean">Ocean Suite ($1,799)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="price-summary">
+                                <div class="price-item">
+                                    <span>7 nights x 2 adults</span>
+                                    <span>$1,299</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>Taxes & fees</span>
+                                    <span>$120</span>
+                                </div>
+                                <div class="price-total">
+                                    <span>Total</span>
+                                    <span>$1,419</span>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-glow btn-block">Continue to Booking</button>
+                            
+                            <div class="form-note">
+                                <i class="fas fa-info-circle"></i> Free cancellation up to 30 days before arrival
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <div class="help-widget">
+                        <h4>Need Help?</h4>
+                        <p>Our travel specialists are here to assist you with your booking and any questions you may have.</p>
+                        <a href="contact.html" class="btn btn-outline btn-block">Contact Us</a>
+                    </div>
+                    
+                    <div class="similar-trips">
+                        <h4>You Might Also Like</h4>
+                        <div class="similar-trip">
+                            <img src="assets/images/destinations/bali.jpg" alt="Bali" loading="lazy">
+                            <div>
+                                <h5>Bali, Indonesia</h5>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <small>4.8</small>
+                                </div>
+                                <span class="price">From $699</span>
+                            </div>
+                        </div>
+                        
+                        <div class="similar-trip">
+                            <img src="assets/images/destinations/santorini.jpg" alt="Santorini" loading="lazy">
+                            <div>
+                                <h5>Santorini, Greece</h5>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <small>4.9</small>
+                                </div>
+                                <span class="price">From $1,499</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/images/destinations/maldives-gallery1.jpg" alt="Maldives Villa" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/destinations/maldives-gallery2.jpg" alt="Maldives Beach" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/destinations/maldives-gallery3.jpg" alt="Maldives Snorkeling" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/destinations/maldives-gallery4.jpg" alt="Maldives Sunset" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Paradise?</h2>
+                <p>Book your Maldivian dream vacation today and create memories that will last a lifetime.</p>
+                <div class="cta-buttons">
+                    <a href="#booking" class="btn btn-primary btn-glow">Book Now</a>
+                    <a href="contact.html" class="btn btn-outline">Ask a Question</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                        <span>TravelWith<span>Sheikh</span></span>
+                    </div>
+                    <p>Explore the World, Your Way. We specialize in creating unforgettable travel experiences tailored to your unique style and preferences.</p>
+                    
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Dubai, UAE</li>
+                        <li><i class="fas fa-phone-alt"></i> +971 4 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@travelwithsheikh.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 TravelWithSheikh. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>

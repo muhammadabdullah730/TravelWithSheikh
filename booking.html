@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | TravelWithSheikh</title>
+    <meta name="description" content="Complete your booking with TravelWithSheikh for your dream vacation. Secure and easy booking process.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/images/icons/compass.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-inner">
+            <div class="compass-spinner"></div>
+            <p>Preparing your booking...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                <span>TravelWith<span>Sheikh</span></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="destinations.html">Destinations <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="destinations.html#europe">Europe</a></li>
+                        <li><a href="destinations.html#asia">Asia</a></li>
+                        <li><a href="destinations.html#americas">Americas</a></li>
+                        <li><a href="destinations.html#africa">Africa</a></li>
+                        <li><a href="destinations.html#middle-east">Middle East</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Booking Hero -->
+    <section class="page-hero booking-hero">
+        <div class="hero-content">
+            <h1>Complete Your <span>Booking</span></h1>
+            <p>Just a few more details to secure your dream vacation</p>
+        </div>
+    </section>
+
+    <!-- Booking Progress -->
+    <section class="booking-progress">
+        <div class="container">
+            <div class="progress-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Trip Details</div>
+                </div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Traveler Info</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Payment</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-label">Confirmation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section booking-form-section">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-main">
+                    <h2>Traveler Information</h2>
+                    <p>Please provide the details of all travelers. This information is required for your booking confirmation and travel documents.</p>
+                    
+                    <form id="travelerForm">
+                        <div class="form-section">
+                            <h3>Primary Traveler</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="dob">Date of Birth *</label>
+                                    <input type="date" id="dob" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nationality">Nationality *</label>
+                                    <select id="nationality" required>
+                                        <option value="">Select Country</option>
+                                        <option value="US">United States</option>
+                                        <option value="UK">United Kingdom</option>
+                                        <option value="AE">United Arab Emirates</option>
+                                        <option value="IN">India</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="AU">Australia</option>
+                                        <!-- More countries would be added here -->
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="passport">Passport Number (if international travel)</label>
+                                <input type="text" id="passport">
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3>Additional Travelers</h3>
+                            <div id="additionalTravelers">
+                                <!-- Additional travelers will be added here -->
+                            </div>
+                            <button type="button" id="addTraveler" class="btn btn-outline">
+                                <i class="fas fa-plus"></i> Add Another Traveler
+                            </button>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3>Special Requests</h3>
+                            <div class="form-group">
+                                <label for="requests">Any special requests or requirements?</label>
+                                <textarea id="requests" rows="4" placeholder="Dietary restrictions, accessibility needs, room preferences, etc."></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <a href="destination-detail.html" class="btn btn-outline">Back</a>
+                            <button type="submit" class="btn btn-primary btn-glow">Continue to Payment</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="booking-sidebar">
+                    <div class="booking-summary">
+                        <h3>Your Trip Summary</h3>
+                        <div class="summary-image">
+                            <img src="assets/images/destinations/maldives.jpg" alt="Maldives" >
+                        </div>
+                        <div class="summary-content">
+                            <h4>Maldives Paradise Getaway</h4>
+                            <div class="summary-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Nov 15 - Nov 22, 2023 (7 nights)</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2 Adults</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-home"></i>
+                                    <span>Sunset Overwater Villa</span>
+                                </div>
+                            </div>
+                            
+                            <div class="price-breakdown">
+                                <div class="price-item">
+                                    <span>7 nights x 2 adults</span>
+                                    <span>$1,299</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>Taxes & fees</span>
+                                    <span>$120</span>
+                                </div>
+                                <div class="price-total">
+                                    <span>Total</span>
+                                    <span>$1,419</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-help">
+                        <h4>Need Assistance?</h4>
+                        <p>Our travel specialists are available 24/7 to help with your booking.</p>
+                        <div class="contact-method">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+971 4 123 4567</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>bookings@travelwithsheikh.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="assets/images/icons/compass.svg" alt="TravelWithSheikh Logo">
+                        <span>TravelWith<span>Sheikh</span></span>
+                    </div>
+                    <p>Explore the World, Your Way. We specialize in creating unforgettable travel experiences tailored to your unique style and preferences.</p>
+                    
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Dubai, UAE</li>
+                        <li><i class="fas fa-phone-alt"></i> +971 4 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@travelwithsheikh.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 TravelWithSheikh. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>
